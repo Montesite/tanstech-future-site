@@ -13,4 +13,4 @@ Allow: /
 User-agent: *
 Allow: /
 
-Sitemap: https://tanstech.com/sitemap.xml
+Sitemap: https://tanstech.com.br/sitemap.xml
